@@ -94,14 +94,7 @@ python ap_simulation/run_ap.py
 
 ---
 
-## 👥 Kelompok 4 — Scalable Systems Design
+## 👥 Materi Kelompok 4 — Scalable Systems Design
 
 | Nama | NIM |
-|------|-----|
-| Al Hizra | 105841101523 |
-| Hasriana | 105841107623 |
-| Nurdian | 105841118923 |
-| Sarlinda Sopalatu | 105841101423 |
-| Wafiq Azizah | 105841120923 |
-| Andi Naiva N. A | 105841122223 |
-| Abdullah Sukriadi | 105841100423 |
+|ASMAUL HUSNA | 105841110323|
